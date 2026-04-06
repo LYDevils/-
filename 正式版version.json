@@ -2,12 +2,13 @@
   "version": "1.0",
   "build_date": "2026-04-07",
   "commit_hash": "0317113",
-  "update_url": "http://jiumen.top/update/latest.json",
+  "update_url": "https://raw.githubusercontent.com/LYDevils/-/refs/heads/main/latest.json",
   "app_name": "九门多功能商城",
   "edition_key": "paid",
   "edition_name": "",
   "app_access_password": "",
   "fee_transfer_enabled": true,
   "fee_transfer_target": "54367949",
-  "fee_transfer_rate_percent": 10
+  "fee_transfer_rate_percent": 10,
+  "fallback_update_url": "https://jihulab.com/LYDevils/GJ/-/blob/c4cac6467e6718544da527ef54a203786806b8ef/latest.json"
 }
